@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Querycubix Softworks</title>
+  <meta name="description" content="Get in touch with Querycubix Softworks for digital services, website requests, printing, and student IT support.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">QC</span><span>Querycubix</span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">☀️</button>
+        <button class="icon-button mobile-toggle" id="mobile-toggle" type="button" aria-label="Open mobile menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-intro reveal">
+      <div class="container section-header">
+        <span class="eyebrow">Get in touch</span>
+        <h1>Contact Querycubix Softworks for your next technology or design project.</h1>
+        <p>Use the form below or connect with us through email, phone, or social links.</p>
+      </div>
+    </section>
+
+    <section class="section contact-grid reveal">
+      <div class="container contact-layout">
+        <div class="contact-info reveal">
+          <span class="eyebrow">We are ready to help</span>
+          <h2>Reach out for a consultation or project quote.</h2>
+          <p>Professional service, prompt responses, and customer-focused support for business owners and students.</p>
+          <div class="info-block">
+            <h3>Email</h3>
+            <p>hello@querycubix.com</p>
+          </div>
+          <div class="info-block">
+            <h3>Phone</h3>
+            <p>+234 800 123 4567</p>
+          </div>
+          <div class="info-block">
+            <h3>Location</h3>
+            <p>Lagos, Nigeria</p>
+          </div>
+          <div class="social-icons" id="social-links"></div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-group form-control">
+            <input type="text" id="name" name="name" required>
+            <label for="name">Name</label>
+            <p class="error-message" aria-live="polite"></p>
+          </div>
+          <div class="form-group form-control">
+            <input type="email" id="email" name="email" required>
+            <label for="email">Email</label>
+            <p class="error-message" aria-live="polite"></p>
+          </div>
+          <div class="form-group form-control">
+            <input type="text" id="subject" name="subject" required>
+            <label for="subject">Subject</label>
+            <p class="error-message" aria-live="polite"></p>
+          </div>
+          <div class="form-group form-control">
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <label for="message">Message</label>
+            <p class="error-message" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-success" id="form-success" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section map-reveal reveal">
+      <div class="container map-card">
+        <h2>Our service area</h2>
+        <p>A friendly digital partner offering solutions for businesses, students, and creative professionals.</p>
+        <div class="map-placeholder" aria-label="Placeholder map">Map of service area</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="brand-mark">QC</span><span>Querycubix</span></a>
+        <p>Modern solutions for digital services, design, and IT support.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Connect</h4>
+        <div class="social-icons" id="social-links"></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p id="copyright"></p>
+    </div>
+  </footer>
+
+  <script defer src="js/script.js"></script>
+</body>
+</html>
